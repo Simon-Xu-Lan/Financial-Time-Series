@@ -22,27 +22,6 @@ The percentage change in asset price.
 ```math
 R_t=\frac{P_t-P_{t-1}}{P_{t-1}}=\frac{P_t}{P_{t-1}}-1
 ```
-Here is the continuous compounding formula:
-
-$$
-FV=\lim_{m\to\infty}C\left(1+\frac{i}{m}\right)^m=Ce^i
-$$
-
-
-Here is the continuous compounding formula:
-
-$$
-FV=\lim_{m\to\infty}C\left(1+\frac{i}{m}\right)^m=Ce^i
-$$
-
-
-```math
-\(\mathrm{FV} = \lim_{m \to \infty} C \left(1 + \frac{i}{m}\right)^m =\) C e^i
-```
-
-
-
-
 
 | Term | Formula |
 |---|---|
